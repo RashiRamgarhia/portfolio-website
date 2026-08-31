@@ -1,0 +1,463 @@
+/* --- 🚀 UNIQUE PORTFOLIO FEATURES CSS --- */
+
+/* 1. Live Ticker */
+.live-ticker-container {
+  width: 100%;
+  overflow: hidden;
+  background: rgba(3, 7, 18, 0.6);
+  border-top: 1px solid rgba(36, 211, 181, 0.1);
+  border-bottom: 1px solid rgba(36, 211, 181, 0.1);
+  padding: 12px 0;
+  backdrop-filter: blur(10px);
+  z-index: 10;
+  position: relative;
+}
+
+.live-ticker-wrapper {
+  display: flex;
+  white-space: nowrap;
+}
+
+.live-ticker-list {
+  display: flex;
+  animation: ticker-slide 30s linear infinite;
+  gap: 40px;
+  padding-right: 40px;
+}
+
+.live-ticker-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.7);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.live-ticker-dot {
+  width: 8px;
+  height: 8px;
+  background-color: var(--cyan);
+  border-radius: 50%;
+  box-shadow: 0 0 10px var(--cyan);
+}
+
+@keyframes ticker-slide {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-100%, 0, 0); }
+}
+
+/* 2. Recruiter Scorecard */
+.scorecard-section {
+  margin-top: 40px;
+  padding: 30px;
+  background: rgba(17, 24, 39, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 24px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.scorecard-header {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.scorecard-header h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.5rem;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.scorecard-header p {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.9rem;
+}
+
+.scorecard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 24px;
+}
+
+.scorecard-card {
+  background: rgba(3, 7, 18, 0.4);
+  border: 1px solid rgba(36, 211, 181, 0.1);
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.scorecard-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--cyan);
+  box-shadow: 0 10px 20px rgba(36, 211, 181, 0.1);
+}
+
+.scorecard-svg-container {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 16px;
+}
+
+.scorecard-svg {
+  transform: rotate(-90deg);
+}
+
+.scorecard-bg-circle {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.05);
+  stroke-width: 8;
+}
+
+.scorecard-fill-circle {
+  fill: none;
+  stroke: var(--cyan);
+  stroke-width: 8;
+  stroke-linecap: round;
+  stroke-dasharray: 251.2;
+  stroke-dashoffset: 251.2;
+  transition: stroke-dashoffset 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.scorecard-value {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.scorecard-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* 3. Skill Radar Chart */
+.radar-section {
+  margin-top: 48px;
+  background: rgba(17, 24, 39, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 24px;
+  padding: 32px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.radar-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .radar-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.radar-chart-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.radar-chart-canvas {
+  max-width: 100%;
+  height: auto;
+}
+
+.radar-info-panel h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.8rem;
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.radar-info-panel p {
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.radar-toggle-container {
+  display: flex;
+  gap: 12px;
+}
+
+.radar-toggle-btn {
+  background: rgba(3, 7, 18, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.7);
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.radar-toggle-btn.active {
+  background: var(--cyan);
+  border-color: var(--cyan);
+  color: #030712;
+  box-shadow: 0 0 15px rgba(36, 211, 181, 0.3);
+}
+
+/* 4. Interactive Terminal Easter Egg */
+.terminal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(3, 7, 18, 0.95);
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.terminal-overlay.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.terminal-window {
+  width: 90%;
+  max-width: 800px;
+  height: 80%;
+  max-height: 500px;
+  background: #030712;
+  border: 1px solid var(--cyan);
+  border-radius: 12px;
+  box-shadow: 0 0 40px rgba(36, 211, 181, 0.2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.terminal-bar {
+  background: rgba(17, 24, 39, 0.8);
+  border-bottom: 1px solid rgba(36, 211, 181, 0.2);
+  padding: 10px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.terminal-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.9rem;
+  color: var(--cyan);
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.terminal-dots {
+  display: flex;
+  gap: 8px;
+}
+
+.terminal-dot-ctrl {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.terminal-dot-close { background-color: #ef4444; cursor: pointer; }
+.terminal-dot-minimize { background-color: #eab308; }
+.terminal-dot-maximize { background-color: #22c55e; }
+
+.terminal-content {
+  flex: 1;
+  padding: 20px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.9rem;
+  color: #10b981;
+  overflow-y: auto;
+  line-height: 1.5;
+}
+
+.terminal-content p {
+  margin-bottom: 10px;
+}
+
+.terminal-input-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.terminal-prompt {
+  color: var(--cyan);
+}
+
+.terminal-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.9rem;
+}
+
+/* 5. Cursor Trail */
+.cursor-trail-particle {
+  position: fixed;
+  width: 6px;
+  height: 6px;
+  background: var(--cyan);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 10000;
+  opacity: 0.8;
+  transform: translate(-50%, -50%);
+  transition: width 0.3s, height 0.3s, opacity 0.3s;
+}
+
+/* --- 🌟 EXTRA PREMIUM ANIMATIONS & MICRO-INTERACTIONS --- */
+
+/* Glass Cards Float & Shadow Glow on Hover */
+.feature-card, 
+.project-card-new, 
+.glass-card, 
+.scorecard-card, 
+.tools-panel-flat,
+.learning-panel,
+.contact-info-card,
+.contact-status-card,
+.contact-form-card {
+  transition: transform 0.45s cubic-bezier(0.165, 0.84, 0.44, 1), 
+              box-shadow 0.45s cubic-bezier(0.165, 0.84, 0.44, 1), 
+              border-color 0.45s ease, 
+              background-color 0.45s ease !important;
+}
+
+.feature-card:hover, 
+.project-card-new:hover, 
+.glass-card:hover, 
+.scorecard-card:hover,
+.contact-info-card:hover,
+.contact-status-card:hover,
+.contact-form-card:hover {
+  transform: translateY(-6px) scale(1.015) !important;
+  box-shadow: 0 20px 40px rgba(36, 211, 181, 0.08), 0 0 30px rgba(167, 139, 250, 0.04) !important;
+  border-color: rgba(36, 211, 181, 0.3) !important;
+  background-color: rgba(15, 23, 42, 0.8) !important;
+}
+
+/* Tools Flat Badges Scale effect */
+.tool-flat-badge {
+  transition: transform 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275), 
+              background-color 0.25s ease, 
+              border-color 0.25s ease !important;
+}
+
+.tool-flat-badge:hover {
+  transform: scale(1.08) translateY(-2px) !important;
+  border-color: var(--cyan) !important;
+  background-color: rgba(36, 211, 181, 0.1) !important;
+  box-shadow: 0 4px 12px rgba(36, 211, 181, 0.15);
+}
+
+/* Primary Button Glow & Pulse */
+.button-primary {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.35s cubic-bezier(0.165, 0.84, 0.44, 1) !important;
+}
+
+.button-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(36, 211, 181, 0.35) !important;
+}
+
+.button-primary::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    45deg,
+    transparent 45%,
+    rgba(255, 255, 255, 0.1) 50%,
+    transparent 55%
+  );
+  transform: rotate(45deg);
+  transition: transform 0.6s ease;
+  pointer-events: none;
+}
+
+.button-primary:hover::after {
+  transform: translate(50%, 50%) rotate(45deg);
+}
+
+/* Navigation Links Slide-in Underlines */
+.nav-links a {
+  position: relative;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--cyan);
+  transition: width 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+  box-shadow: 0 0 6px var(--cyan);
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* Timeline Milestones Shift-in Hover */
+.timeline-item {
+  transition: transform 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease !important;
+}
+
+.timeline-item:hover {
+  transform: translateX(8px) !important;
+  border-color: var(--cyan) !important;
+}
+
+/* Nexa Assistant FAB bounce & pulse animation */
+@keyframes fab-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(36, 211, 181, 0.4); }
+  70% { box-shadow: 0 0 0 15px rgba(36, 211, 181, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(36, 211, 181, 0); }
+}
+
+.Nexa-fab {
+  animation: fab-pulse 2s infinite;
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+}
+
+.Nexa-fab:hover {
+  transform: scale(1.1) rotate(5deg) !important;
+}

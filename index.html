@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- hello  -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rashi Ramghadia | Data Science Portfolio</title>
+  <meta name="description"
+    content="Data Science and Machine Learning portfolio for Rashi Ramghadia, aspiring data scientist and Python programmer specializing in analytics and predictive solutions.">
+  <meta name="theme-color" content="#07090f">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rashi Ramghadia | Data Science Portfolio">
+  <meta property="og:description"
+    content="Explore Rashi Ramghadia's data science and machine learning journey, skills, projects, certifications, and recruiter-ready achievements.">
+  <meta property="og:url" content="https://RashiRamgarhia.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2307090f'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Arial' font-size='24' font-weight='700' fill='%2324d3b5'%3ERR%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/nexa-ai.css">
+  <link rel="stylesheet" href="css/features.css">
+  
+  <script defer src="js/portfolioData.js"></script>
+  <script defer src="js/app.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/nexa-ai.js"></script>
+  <script defer src="js/features.js"></script>
+</head>
+
+<body>
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="icon-arrow" viewBox="0 0 24 24">
+      <path d="M5 12h14m-6-6 6 6-6 6"></path>
+    </symbol>
+    <symbol id="icon-download" viewBox="0 0 24 24">
+      <path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v3h14v-3"></path>
+    </symbol>
+    <symbol id="icon-print" viewBox="0 0 24 24">
+      <path d="M7 8V4h10v4M7 17H5v-6h14v6h-2M7 14h10v6H7v-6Z"></path>
+    </symbol>
+    <symbol id="icon-send" viewBox="0 0 24 24">
+      <path d="m4 12 16-8-6 16-3-7-7-1Z"></path>
+    </symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 24 24">
+      <path d="M4 4h16v16H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+      <path d="M8.5 9.5h2.5v7H8.5zM8.5 8h2.5v1.5H8.5zM13.5 12.5h2.5v4.5h-2.5zM13.5 9.5h2.5v1.5h-2.5z"
+        fill="currentColor"></path>
+    </symbol>
+    <symbol id="icon-github" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.17 6.839 9.489.5.092.682-.217.682-.483 0-.237-.009-.868-.014-1.703-2.782.604-3.369-1.34-3.369-1.34-.454-1.154-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.071 1.531 1.032 1.531 1.032.892 1.528 2.341 1.087 2.91.832.092-.647.35-1.087.636-1.337-2.22-.252-4.555-1.11-4.555-4.945 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.646 0 0 .84-.269 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.295 2.748-1.026 2.748-1.026.546 1.376.202 2.393.1 2.646.64.699 1.028 1.592 1.028 2.683 0 3.842-2.337 4.689-4.566 4.935.359.31.678.92.678 1.852 0 1.337-.012 2.416-.012 2.745 0 .268.18.58.688.482A10.013 10.013 0 0 0 22 12c0-5.523-4.477-10-10-10z">
+      </path>
+    </symbol>
+    <symbol id="icon-portfolio" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M4 6h16v2H4zm0 4h16v10H4zM6 12a6 6 0 0 1 12 0h-2a4 4 0 0 0-8 0H6z"></path>
+    </symbol>
+    <symbol id="icon-x" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6 6 18"></path>
+    </symbol>
+    <symbol id="icon-top" viewBox="0 0 24 24">
+      <path d="M12 19V5m0 0-6 6m6-6 6 6"></path>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="neural-background" aria-hidden="true">
+    <canvas id="particle-canvas" class="neural-canvas"></canvas>
+    <div class="neural-gradient-mesh"></div>
+    <div class="neural-aurora neural-aurora-a"></div>
+    <div class="neural-aurora neural-aurora-b"></div>
+    <div class="neural-data-lines"></div>
+  </div>
+  <div class="mouse-glow" id="mouseGlow" aria-hidden="true"></div>
+
+  <div class="preloader" id="preloader" role="status" aria-live="polite">
+    <div class="preloader-card">
+      <div class="preloader-logo">RR</div>
+      <div class="preloader-track" aria-hidden="true">
+        <span></span>
+      </div>
+      <p>Initializing Intelligence...</p>
+    </div>
+  </div>
+
+  <div class="scroll-progress-container" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollBar"></div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Rashi Ramghadia home">
+        <span class="brand-mark">RR</span>
+        <span class="brand-copy">
+          <strong>Rashi Ramghadia</strong>
+          <span>Data Science Portfolio</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links" id="navLinks" aria-label="Portfolio sections">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#projects">Projects</a>
+        <a href="#nexa-ai">Nexa AI</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="command-trigger" type="button" data-open-command aria-label="Open portfolio command center">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <span>Explore</span>
+        <kbd>Ctrl K</kbd>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow-row">
+            <span class="status-badge">Open for Internships</span>
+            <span class="signal-text">Python, SQL, data analytics, and machine learning foundations</span>
+          </div>
+          <h1 id="hero-title">Rashi Ramghadia</h1>
+          <p class="hero-role">
+            <span>Aspiring Data Scientist</span>
+            <span>Python Programmer</span>
+            <span>AI and ML Enthusiast</span>
+          </p>
+          <p class="hero-headline">
+            Pursuing B.Tech Computer Science Engineering with a specialization in Data Science & Machine Learning. Focused on turning complex data into clear insights, building automated pipelines, and continuous learning.
+          </p>
+          <p class="typewriter-line" aria-live="polite">
+            Currently sharpening <span data-typewriter></span>
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">
+              <span>View Projects</span>
+              <svg class="icon">
+                <use href="#icon-arrow"></use>
+              </svg>
+            </a>
+            <button class="button button-secondary" type="button" data-download-resume>
+              <span>Download Resume</span>
+              <svg class="icon">
+                <use href="#icon-download"></use>
+              </svg>
+            </button>
+          </div>
+          <div class="social-dashboard" id="socialDashboard" aria-label="Professional profiles"></div>
+
+          <div class="hero-scroll-indicator" aria-hidden="true">
+            <div class="scroll-mouse">
+              <span class="scroll-wheel"></span>
+            </div>
+            <span class="scroll-text">Scroll to explore</span>
+          </div>
+        </div>
+        <div class="hero-image-container reveal" style="display: flex; justify-content: center; align-items: center; position: relative;">
+          <img src="assets/images/image.jpeg" alt="Rashi Ramghadia Profile" style="width: 100%; max-width: 380px; border-radius: 24px; border: 1px solid rgba(255,255,255,0.1); box-shadow: 0 20px 40px rgba(0,0,0,0.4), 0 0 40px rgba(255, 74, 119, 0.15); object-fit: cover; aspect-ratio: 4/5;">
+        </div>
+      </div>
+    </section>
+
+
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-heading reveal about-heading">
+          <span class="section-kicker">About Me</span>
+          <h2 id="about-title">Analytical Mind, Steady Learner, Builder at Heart</h2>
+          <p class="section-intro">
+            A recruiter-focused portfolio demonstrating rigorous academic velocity, hands-on programming logic, database structures, and analytical problem-solving momentum.
+          </p>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>
+              I am pursuing a <strong>B.Tech Computer Science & Engineering</strong> specializing in Data Science and Machine Learning at Lovely Professional University, Phagwara, Punjab, maintaining an academic CGPA of <strong>9.3</strong>.
+            </p>
+            <p>
+              My analytical focus centers on <strong>Python programming</strong>, SQL database manipulation, data preprocessing pipelines, exploratory analysis (EDA), and data visualizations to solve actionable challenges.
+            </p>
+            <p>
+              I enjoy <strong>breaking complex patterns</strong> into clear solutions, implementing clean structured code, and building projects that demonstrate compound growth and practical technology execution.
+            </p>
+            <p>
+              I believe consistent <strong>structured learning compounds</strong>. I keep improving through structured courses, active project-building, verification workshops, and deliberate daily practice.
+            </p>
+            <div class="about-pill-list" aria-label="Professional strengths">
+              <span>Data Scientist Learner</span>
+              <span>Python Programmer</span>
+              <span>LPU CSE specializing in Data Science</span>
+              <span>Analytical Mindset</span>
+              <span>Data Cleaning & EDA</span>
+              <span>Continuous Learner</span>
+            </div>
+          </div>
+          <div class="about-cards reveal" aria-label="Key highlights">
+            <article class="feature-card">
+              <div class="card-icon" aria-hidden="true">
+                <i class="fa-solid fa-chart-simple"></i>
+              </div>
+              <h3>Data Science Focus</h3>
+              <p>Working with data cleaning, exploratory analysis, visualization, and SQL databases.</p>
+            </article>
+            <article class="feature-card">
+              <div class="card-icon" aria-hidden="true">
+                <i class="fa-solid fa-brain"></i>
+              </div>
+              <h3>Machine Learning</h3>
+              <p>Strengthening foundations of predictive models, algorithms, and validation workflows.</p>
+            </article>
+            <article class="feature-card">
+              <div class="card-icon" aria-hidden="true">
+                <i class="fa-solid fa-microscope"></i>
+              </div>
+              <h3>Problem Solving</h3>
+              <p>Breaking down computational problems and translating them into modular code pipelines.</p>
+            </article>
+            <article class="feature-card">
+              <div class="card-icon" aria-hidden="true">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <h3>Continuous Learning</h3>
+              <p>Improving through industry workshops, coding platforms, and data analytics benchmarks.</p>
+            </article>
+          </div>
+        </div>
+        <div class="about-stats reveal" aria-label="Key portfolio metrics">
+          <div class="stat-card">
+            <span class="stat-number" data-count="9" data-decimals="1" data-suffix=".7">0.0</span>
+            <p>CGPA</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-count="3" data-suffix="+">0+</span>
+            <p>Projects Completed</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-count="1000" data-suffix="+">0+</span>
+            <p>Learning Hours</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-count="3" data-suffix="+">0+</span>
+            <p>Certifications</p>
+          </div>
+        </div>
+
+        <!-- 🚀 Recruiter Scorecard Feature -->
+        <div class="scorecard-section reveal">
+          <div class="scorecard-header">
+            <h3>Recruiter Scorecard</h3>
+            <p>Quantitative breakdown of core attributes and learning speed</p>
+          </div>
+          <div class="scorecard-grid">
+            <div class="scorecard-card">
+              <div class="scorecard-svg-container">
+                <svg class="scorecard-svg" width="100" height="100">
+                  <circle class="scorecard-bg-circle" cx="50" cy="50" r="40"></circle>
+                  <circle class="scorecard-fill-circle" cx="50" cy="50" r="40" data-value="90"></circle>
+                </svg>
+                <div class="scorecard-value">0%</div>
+              </div>
+              <span class="scorecard-label">Learning Velocity</span>
+            </div>
+            <div class="scorecard-card">
+              <div class="scorecard-svg-container">
+                <svg class="scorecard-svg" width="100" height="100">
+                  <circle class="scorecard-bg-circle" cx="50" cy="50" r="40"></circle>
+                  <circle class="scorecard-fill-circle" cx="50" cy="50" r="40" data-value="82"></circle>
+                </svg>
+                <div class="scorecard-value">0%</div>
+              </div>
+              <span class="scorecard-label">Problem Solving</span>
+            </div>
+            <div class="scorecard-card">
+              <div class="scorecard-svg-container">
+                <svg class="scorecard-svg" width="100" height="100">
+                  <circle class="scorecard-bg-circle" cx="50" cy="50" r="40"></circle>
+                  <circle class="scorecard-fill-circle" cx="50" cy="50" r="40" data-value="88"></circle>
+                </svg>
+                <div class="scorecard-value">0%</div>
+              </div>
+              <span class="scorecard-label">Consistency</span>
+            </div>
+            <div class="scorecard-card">
+              <div class="scorecard-svg-container">
+                <svg class="scorecard-svg" width="100" height="100">
+                  <circle class="scorecard-bg-circle" cx="50" cy="50" r="40"></circle>
+                  <circle class="scorecard-fill-circle" cx="50" cy="50" r="40" data-value="75"></circle>
+                </svg>
+                <div class="scorecard-value">0%</div>
+              </div>
+              <span class="scorecard-label">Data &amp; ML Foundations</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading reveal skills-heading">
+          <span class="section-kicker">Technical Stack</span>
+          <h2 id="skills-title">Skills &amp; Technology Stack</h2>
+          <p class="section-intro">
+            Practical computational skills and data visualization metrics with demonstrable learning momentum.
+          </p>
+        </div>
+
+        <div class="skills-grid reveal">
+          <article class="skill-card reveal">
+            <header class="skill-card-header">
+              <span class="skill-grid-label"><i class="fa-solid fa-code" aria-hidden="true"></i> Programming Languages</span>
+              <p class="skill-card-desc">Core languages used for scripting, analysis, database management, and layouts.</p>
+            </header>
+            <div class="skill-list">
+              <div class="skill-row">
+                <div class="skill-row-top">
+                  <span class="skill-name">Python</span>
+                  <span class="progress-value">80%</span>
+                </div>
+                <div class="progress-track"><span class="progress-fill" style="width:0%" data-progress="80"></span></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-top">
+                  <span class="skill-name">SQL</span>
+                  <span class="progress-value">75%</span>
+                </div>
+                <div class="progress-track"><span class="progress-fill" style="width:0%" data-progress="75"></span></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-top">
+                  <span class="skill-name">HTML</span>
+                  <span class="progress-value">80%</span>
+                </div>
+                <div class="progress-track"><span class="progress-fill" style="width:0%" data-progress="80"></span></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-top">
+                  <span class="skill-name">CSS</span>
+                  <span class="progress-value">78%</span>
+                </div>
+                <div class="progress-track"><span class="progress-fill" style="width:0%" data-progress="78"></span></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-top">
+                  <span class="skill-name">JavaScript</span>
+                  <span class="progress-value">65%</span>
+                </div>
+                <div class="progress-track"><span class="progress-fill" style="width:0%" data-progress="65"></span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <header class="skill-card-header">
+              <span class="skill-grid-label"><i class="fa-solid fa-chart-line" aria-hidden="true"></i> Data Science &amp; Analytics</span>
+              <p class="skill-card-desc">Libraries, pipelines, and data profiling techniques for analytics dashboards.</p>
+            </header>
+            <div class="skill-list">
+              <div class="skill-row">
+                <div class="skill-row-top">
+                  <span class="skill-name">Pandas</span>
+                  <span class="progress-value">85%</span>
+                </div>
+                <div class="progress-track"><span class="progress-fill" style="width:0%" data-progress="85"></span></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-top">
+                  <span class="skill-name">NumPy</span>
+                  <span class="progress-value">80%</span>
+                </div>
+                <div class="progress-track"><span class="progress-fill" style="width:0%" data-progress="80"></span></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-top">
+                  <span class="skill-name">Data Cleaning</span>
+                  <span class="progress-value">88%</span>
+                </div>
+                <div class="progress-track"><span class="progress-fill" style="width:0%" data-progress="88"></span></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-top">
+                  <span class="skill-name">Data Visualization</span>
+                  <span class="progress-value">82%</span>
+                </div>
+                <div class="progress-track"><span class="progress-fill" style="width:0%" data-progress="82"></span></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-top">
+                  <span class="skill-name">Exploratory Data Analysis (EDA)</span>
+                  <span class="progress-value">85%</span>
+                </div>
+                <div class="progress-track"><span class="progress-fill" style="width:0%" data-progress="85"></span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <header class="skill-card-header">
+              <span class="skill-grid-label"><i class="fa-solid fa-brain" aria-hidden="true"></i> Machine Learning &amp; AI</span>
+              <p class="skill-card-desc">Foundations of learning workflows, model evaluation, and predictive pipelines.</p>
+            </header>
+            <div class="skill-list">
+              <div class="skill-row">
+                <div class="skill-row-top">
+                  <span class="skill-name">Machine Learning foundations</span>
+                  <span class="progress-value">70%</span>
+                </div>
+                <div class="progress-track"><span class="progress-fill" style="width:0%" data-progress="70"></span></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-top">
+                  <span class="skill-name">Supervised Learning</span>
+                  <span class="progress-value">65%</span>
+                </div>
+                <div class="progress-track"><span class="progress-fill" style="width:0%" data-progress="65"></span></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-top">
+                  <span class="skill-name">Unsupervised Learning</span>
+                  <span class="progress-value">55%</span>
+                </div>
+                <div class="progress-track"><span class="progress-fill" style="width:0%" data-progress="55"></span></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-top">
+                  <span class="skill-name">Model Evaluation</span>
+                  <span class="progress-value">60%</span>
+                </div>
+                <div class="progress-track"><span class="progress-fill" style="width:0%" data-progress="60"></span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <header class="skill-card-header">
+              <span class="skill-grid-label"><i class="fa-solid fa-calculator" aria-hidden="true"></i> Mathematics for AI</span>
+              <p class="skill-card-desc">Theoretical base powering optimization, statistical matrices, and calculations.</p>
+            </header>
+            <div class="skill-list">
+              <div class="skill-row">
+                <div class="skill-row-top">
+                  <span class="skill-name">Statistics</span>
+                  <span class="progress-value">70%</span>
+                </div>
+                <div class="progress-track"><span class="progress-fill" style="width:0%" data-progress="70"></span></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-top">
+                  <span class="skill-name">Probability</span>
+                  <span class="progress-value">65%</span>
+                </div>
+                <div class="progress-track"><span class="progress-fill" style="width:0%" data-progress="65"></span></div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-top">
+                  <span class="skill-name">Linear Algebra</span>
+                  <span class="progress-value">60%</span>
+                </div>
+                <div class="progress-track"><span class="progress-fill" style="width:0%" data-progress="60"></span></div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+
+
+        <!-- Active Learning Panel -->
+        <div class="learning-panel reveal">
+          <div class="learning-panel-inner">
+            <div class="learning-panel-left">
+              <div class="learning-panel-title-row">
+                <span class="skill-grid-label"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Active Learning</span>
+                <span class="learning-live-badge">
+                  <span class="learning-pulse-dot"></span>
+                  In Progress
+                </span>
+              </div>
+              <p class="learning-panel-desc">Actively strengthening array structures, tabular model workflows, and clean preprocessing techniques.</p>
+            </div>
+            <div class="learning-panel-badges">
+              <span class="learning-tech-badge"><i class="fa-solid fa-network-wired" aria-hidden="true"></i> Data Structures &amp; Algorithms</span>
+              <span class="learning-tech-badge"><i class="fa-solid fa-gears" aria-hidden="true"></i> Scikit-Learn Pipelines</span>
+              <span class="learning-tech-badge"><i class="fa-solid fa-database" aria-hidden="true"></i> Advanced SQL Queries</span>
+              <span class="learning-tech-badge"><i class="fa-solid fa-chart-pie" aria-hidden="true"></i> Quantitative EDA</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools & Frameworks -->
+        <div class="tools-panel-flat reveal">
+          <div class="tools-panel-flat-header">
+            <div class="tools-panel-header-top">
+              <span class="skill-grid-label"><i class="fa-solid fa-toolbox" aria-hidden="true"></i> Tools &amp; Frameworks</span>
+              <p class="tools-panel-desc">Development environments, analytics dashboards, and version control tools.</p>
+            </div>
+            <div class="tools-filter-bar" role="group" aria-label="Filter tools and frameworks">
+              <button class="tools-filter-btn active" data-filter="all" aria-pressed="true">All</button>
+              <button class="tools-filter-btn" data-filter="languages" aria-pressed="false">Languages</button>
+              <button class="tools-filter-btn" data-filter="data-science" aria-pressed="false">Data Science</button>
+              <button class="tools-filter-btn" data-filter="databases" aria-pressed="false">Databases</button>
+              <button class="tools-filter-btn" data-filter="tools-cloud" aria-pressed="false">Tools &amp; Versioning</button>
+            </div>
+          </div>
+          <div class="tools-flat-badges" id="toolsBadgesContainer">
+            <span class="tool-flat-badge" data-category="languages"><i class="fa-brands fa-python" aria-hidden="true" style="color:#24d3b5"></i> Python</span>
+            <span class="tool-flat-badge" data-category="languages databases"><i class="fa-solid fa-database" aria-hidden="true"></i> SQL</span>
+            <span class="tool-flat-badge" data-category="data-science"><i class="fa-solid fa-table" aria-hidden="true"></i> Pandas</span>
+            <span class="tool-flat-badge" data-category="data-science"><i class="fa-solid fa-list-ol" aria-hidden="true"></i> NumPy</span>
+            <span class="tool-flat-badge" data-category="data-science"><i class="fa-solid fa-chart-pie" aria-hidden="true"></i> Matplotlib</span>
+            <span class="tool-flat-badge" data-category="data-science"><i class="fa-solid fa-chart-area" aria-hidden="true"></i> Seaborn</span>
+            <span class="tool-flat-badge" data-category="tools-cloud"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Jupyter Notebook</span>
+            <span class="tool-flat-badge" data-category="tools-cloud"><i class="fa-brands fa-git-alt" aria-hidden="true" style="color:#f05032"></i> Git</span>
+            <span class="tool-flat-badge" data-category="tools-cloud"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</span>
+            <span class="tool-flat-badge" data-category="tools-cloud"><i class="fa-solid fa-code" aria-hidden="true"></i> VS Code</span>
+            <span class="tool-flat-badge" data-category="databases"><i class="fa-solid fa-database" aria-hidden="true"></i> MySQL</span>
+            <span class="tool-flat-badge" data-category="tools-cloud"><i class="fa-solid fa-chart-column" aria-hidden="true" style="color:#f5c451"></i> Power BI</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section timeline-section" id="journey" aria-labelledby="journey-title">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <span class="section-kicker">Academic Journey</span>
+          <h2 id="journey-title">A focused roadmap from foundations to AI projects</h2>
+        </div>
+        <ol class="timeline" aria-label="Academic learning timeline">
+          <li class="timeline-item reveal">
+            <time>2025</time>
+            <h3>Started B.Tech CSE</h3>
+            <p>Specialization in Data Science & Machine Learning at Lovely Professional University, maintaining a 9.3 CGPA.
+            </p>
+          </li>
+          <li class="timeline-item reveal">
+            <time>2025</time>
+            <h3>Built First Portfolio Website</h3>
+            <p>Created a responsive personal website to organize coding projects, visual skills, and learning goals.</p>
+          </li>
+          <li class="timeline-item reveal">
+            <time>2026</time>
+            <h3>AI-Powered Data Science Projects</h3>
+            <p>Started building AI-supported projects for analytics profiling, data visualization, and automation workflows.</p>
+          </li>
+          <li class="timeline-item reveal">
+            <time>2026</time>
+            <h3>Workshops and Certifications</h3>
+            <p>Completed industry-oriented certifications across Cyber Security, Power BI, and Web Scraping pipelines.</p>
+          </li>
+          <li class="timeline-item reveal">
+            <time>Present Stage</time>
+            <h3>Expanding Core Skills</h3>
+            <p>Deepening knowledge in data analytics models, database schemas, programming algorithms, and structured ML foundations.</p>
+          </li>
+          <li class="timeline-item reveal">
+            <time>Future Goal</time>
+            <h3>Product-Based Data Scientist</h3>
+            <p>Transitioning into Applied Data Science roles, translating statistics and algorithms into production-ready analytical pipelines.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Projects</span>
+          <h2 id="projects-title">Recruiter-Ready Projects</h2>
+          <p class="section-intro">A curated collection of data science pipelines, AI assistants, and backend systems demonstrating solid execution.</p>
+        </div>
+        <div class="project-tabs-bar reveal" id="projectTabs" role="tablist" aria-label="Project categories"></div>
+        <div class="project-grid-new" id="projectGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section nexa-ai-home-section" id="nexa-ai" aria-labelledby="nexa-ai-home-title">
+      <div class="container nexa-ai-home-grid">
+        <div class="nexa-ai-home-copy reveal">
+          <span class="section-kicker">Meet Nexa AI</span>
+          <h2 id="nexa-ai-home-title">Nexa AI - Portfolio Intelligence Assistant</h2>
+          <p class="section-intro">
+            An intelligent Gemini-powered assistant designed to guide recruiters, answer profile queries, review resumes, or explain my code.
+          </p>
+          <p>
+            Nexa AI is built using the Gemini API. It runs fully in the browser to maintain conversational memory, read the portfolio grounding data, and provide streaming markdown explanations.
+          </p>
+          <div class="nexa-ai-home-actions">
+            <button class="button button-primary" type="button" data-open-nexa-ai>
+              <span>Chat with Nexa AI</span>
+              <svg class="icon">
+                <use href="#icon-send"></use>
+              </svg>
+            </button>
+            <a class="button button-secondary" href="#projects">
+              <span>Explore Projects</span>
+              <svg class="icon">
+                <use href="#icon-arrow"></use>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="nexa-ai-home-card reveal" aria-label="Nexa AI capabilities preview">
+          <div class="nexa-ai-home-logo-wrap">
+            <img src="assets/images/nexa-logo.png" alt="Nexa logo" width="128" height="128">
+          </div>
+          <div class="nexa-ai-home-card-body">
+            <span class="status-badge pulse-badge">Gemini Powered</span>
+            <h3>Portfolio Intelligence Assistant</h3>
+            <p>
+              Portfolio guide, data tutor, and recruiter assistant in one. Powered by Google Gemini with streaming responses.
+            </p>
+            <div class="nexa-ai-home-chips" aria-label="Nexa capabilities">
+              <span>Portfolio Q&amp;A</span>
+              <span>Project Demos</span>
+              <span>Skills Matrix</span>
+              <span>Career Goals</span>
+              <span>Mock Interview</span>
+              <span>Resume Review</span>
+              <span>Code Mentoring</span>
+              <span>Recruiter Mode</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <section class="section certifications-section" id="certifications" aria-labelledby="certifications-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Verification</span>
+          <h2 id="certifications-title">Certifications &amp; Milestones</h2>
+          <p class="section-intro">Verified credentials, technical courses, and dashboard visualization workshops completed.</p>
+        </div>
+        <div class="filter-bar" id="certificateFilters" aria-label="Certification filters"></div>
+        <div class="certificate-grid" id="certificateGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-heading centered reveal">
+          <span class="section-kicker">Get In Touch</span>
+          <h2 id="contact-title">Let's Connect</h2>
+          <p class="section-intro">Open to internships, project collaborations, learning opportunities, and technical discussions.</p>
+        </div>
+
+        <div class="contact-layout reveal">
+          <!-- LEFT COLUMN: Info -->
+          <div class="contact-info-column">
+            <div class="contact-info-card glass-card">
+              <h3>Contact Details</h3>
+              <ul class="contact-info-list">
+                <li class="contact-info-item">
+                  <span class="contact-icon-wrapper" aria-hidden="true">
+                    <i class="fa-solid fa-envelope"></i>
+                  </span>
+                  <div>
+                    <strong>Email</strong>
+                    <a href="mailto:rashiramghadia@gmail.com">rashiramghadia@gmail.com</a>
+                  </div>
+                </li>
+                <li class="contact-info-item">
+                  <span class="contact-icon-wrapper" aria-hidden="true">
+                    <i class="fa-solid fa-location-dot"></i>
+                  </span>
+                  <div>
+                    <strong>Location</strong>
+                    <span>Phagwara, Punjab, India</span>
+                  </div>
+                </li>
+                <li class="contact-info-item">
+                  <span class="contact-icon-wrapper" aria-hidden="true">
+                    <i class="fa-solid fa-phone"></i>
+                  </span>
+                  <div>
+                    <strong>Phone</strong>
+                    <span>Available Upon Request</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="contact-status-card glass-card">
+              <div class="status-pulse-wrapper">
+                <span class="status-pulse-dot"></span>
+                <strong>Availability Status</strong>
+              </div>
+              <p>Open for internships, learning opportunities, data collaborations, and recruiter discussions.</p>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN: Pre-validated Email Form -->
+          <div class="contact-form-card glass-card">
+            <form id="contactForm" autocomplete="on" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="contactName">Name</label>
+                  <input type="text" id="contactName" name="name" placeholder="Your full name" autocomplete="name" aria-describedby="nameError" required>
+                  <span class="error-message" id="nameError">Please enter your name</span>
+                </div>
+                <div class="form-group">
+                  <label for="contactEmail">Email</label>
+                  <input type="email" id="contactEmail" name="email" placeholder="your.email@example.com" autocomplete="email" aria-describedby="emailError" required>
+                  <span class="error-message" id="emailError">Please enter a valid email address</span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="contactSubject">Subject</label>
+                <input type="text" id="contactSubject" name="subject" placeholder="Internship, project, or general inquiry" aria-describedby="subjectError" required>
+                <span class="error-message" id="subjectError">Please enter a subject</span>
+              </div>
+              <div class="form-group">
+                <label for="contactMessage">Message</label>
+                <textarea id="contactMessage" name="message" rows="5" placeholder="Describe the opportunity, goals, timeline, or details." aria-describedby="messageError" required></textarea>
+                <span class="error-message" id="messageError">Please enter a message</span>
+              </div>
+
+              <button type="submit" id="contactSubmitBtn" class="button button-primary contact-submit-btn">
+                <span class="btn-text">Send Message</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+                <span class="btn-success-icon" aria-hidden="true">&#x2713;</span>
+              </button>
+
+              <div class="form-alert" id="formStatusAlert" role="alert" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-labelledby="footer-title">
+    <div class="container footer-shell">
+      <div class="footer-grid">
+        <section class="footer-panel footer-brand-panel" aria-labelledby="footer-title">
+          <a class="brand footer-brand" href="#home" aria-label="Rashi Ramghadia home">
+            <span class="brand-mark">RR</span>
+            <span class="brand-copy">
+              <strong id="footer-title">Rashi Ramghadia</strong>
+              <span>Aspiring Data Scientist</span>
+            </span>
+          </a>
+          <p>Analytical mind focused on data cleaning pipelines, exploratory dashboard analytics, and machine learning models.</p>
+        </section>
+        <nav class="footer-panel footer-link-panel" aria-label="Quick links">
+          <h3>Quick Links</h3>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#journey">Journey</a>
+          <a href="#projects">Projects</a>
+          <a href="#nexa-ai">Nexa AI</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <section class="footer-panel footer-link-panel" aria-labelledby="footer-profiles-title">
+          <h3 id="footer-profiles-title">Professional Profiles</h3>
+          <a href="https://github.com/RashiRamgarhia" target="_blank" rel="noreferrer noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/rashi-ramgarhia-92733a252" target="_blank" rel="noreferrer noopener">LinkedIn</a>
+          <a href="mailto:rashiramghadia@gmail.com">Email</a>
+          <button class="footer-link-button" type="button" data-download-resume>Resume</button>
+        </section>
+        <section class="footer-panel footer-focus-panel" aria-labelledby="footer-focus-title">
+          <h3 id="footer-focus-title">Current Focus</h3>
+          <div class="footer-focus-badges">
+            <span>Python Scripting</span>
+            <span>Data Preprocessing</span>
+            <span>Exploratory Analytics</span>
+            <span>SQL Databases</span>
+          </div>
+        </section>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Rashi Ramghadia</p>
+        <p>Built with passion for Data Science and Machine Learning.</p>
+        <a class="back-to-top" href="#home" aria-label="Back to top">
+          <svg class="icon" aria-hidden="true">
+            <use href="#icon-top"></use>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- command palette center -->
+  <dialog class="command-palette" id="commandPalette" aria-labelledby="commandPaletteTitle">
+    <div class="command-shell">
+      <div class="command-search-row">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <label class="sr-only" for="commandSearch">Search portfolio actions</label>
+        <input type="search" id="commandSearch" placeholder="Search sections, projects, profiles, actions..." autocomplete="off">
+        <button class="icon-button command-close" type="button" aria-label="Close command center">
+          <svg class="icon" aria-hidden="true">
+            <use href="#icon-x"></use>
+          </svg>
+        </button>
+      </div>
+      <div class="command-meta-row">
+        <h2 id="commandPaletteTitle">Portfolio Command Center</h2>
+        <span>Navigate, share, download, or open profiles</span>
+      </div>
+      <div class="command-results" id="commandResults" role="listbox" aria-label="Portfolio commands"></div>
+      <p class="command-empty" id="commandEmpty" hidden>No matching action found.</p>
+    </div>
+  </dialog>
+
+  <!-- Certificate Details modal -->
+  <dialog class="certificate-dialog" id="certificateDialog" aria-labelledby="certificateDialogTitle">
+    <button class="icon-button dialog-close" type="button" aria-label="Close certificate preview">
+      <svg class="icon">
+        <use href="#icon-x"></use>
+      </svg>
+    </button>
+    <div class="dialog-body">
+      <div class="dialog-img-container">
+        <img id="certificateDialogImage" src="" alt="">
+      </div>
+      <div class="dialog-content">
+        <h2 id="certificateDialogTitle"></h2>
+        <div class="dialog-meta-list">
+          <div class="meta-item">
+            <span class="meta-label">Issuer</span>
+            <strong id="certificateDialogIssuer"></strong>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Issue Date</span>
+            <strong id="certificateDialogDate"></strong>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Credential ID</span>
+            <strong id="certificateDialogId"></strong>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Verification Status</span>
+            <strong>
+              <span class="status-badge-verified">
+                <i class="fa-solid fa-circle-check"></i> Active &amp; Verified
+              </span>
+            </strong>
+          </div>
+        </div>
+        <a class="button button-primary" id="certificateDialogLink" href="#" target="_blank" rel="noreferrer">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          <span>Verify Credential Authenticity</span>
+        </a>
+      </div>
+    </div>
+  </dialog>
+</body>
+
+</html>
