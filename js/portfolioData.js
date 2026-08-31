@@ -45,7 +45,7 @@ const portfolioData = {
     degree: "B.Tech in Computer Science Engineering",
     specialization: "Data Science and Machine Learning",
     institution: "Lovely Professional University",
-    status: "CGPA: 9.7 (In progress)",
+    status: "CGPA: 9.3 (In progress)",
     startDate: "August 2025"
   },
   skills: {
@@ -102,7 +102,7 @@ const portfolioData = {
         ],
         techStack: ["HTML5", "CSS3", "JavaScript (ES6)", "Canvas API", "Gemini API"],
         image: "assets/hero-ai-lab.png",
-        codeUrl: "https://github.com/RashiRamgarhia"
+        codeUrl: "https://rashiramgarhia.github.io/portfolio-website/"
       },
       {
         category: "data-science",
